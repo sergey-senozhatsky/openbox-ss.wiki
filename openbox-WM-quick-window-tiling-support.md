@@ -1,3 +1,6 @@
+A trivial window tiling for openbox WM. It doesn't handle all the possible corner cases, it just  
+does what I need on a daily basis.
+
 * Split tiles horizontally and give focused window 50% of screen area:
 ```
     <keybind key="W-f">
