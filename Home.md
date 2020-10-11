@@ -1,3 +1,4 @@
+Split tiles horizontally and give focused window 50% of screen area:
 ```
     <keybind key="W-f">
       <action name="SplitTilesHoriz">
@@ -7,6 +8,7 @@
 ```
 ![Horizontal split with maximize_focused=true](https://raw.githubusercontent.com/sergey-senozhatsky/openbox-ss/screenshots/screenshots/screen0-thumb.png)
 
+Split tiles horizontally, but give equal screen area to each tile:
 ```
     <keybind key="W-g">
       <action name="SplitTilesHoriz">
@@ -15,6 +17,7 @@
 ```
 ![Horizontal split with maximize_focused=false](https://raw.githubusercontent.com/sergey-senozhatsky/openbox-ss/screenshots/screenshots/screen1-thumb.png)
 
+Split tiles vertically (2 rows) and give all tiles equal screen area (when possible):
 ```
    <keybind key="W-h">
       <action name="SplitTilesVert">
@@ -24,6 +27,7 @@
 ```
 ![Vertical split with maximize_focused=false](https://raw.githubusercontent.com/sergey-senozhatsky/openbox-ss/screenshots/screenshots/screen2-thumb.png)
 
+Split tiles vertically (2 rows) and maximize focused window:
 ```
     <keybind key="W-j">
       <action name="SplitTilesVert">
